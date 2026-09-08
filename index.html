@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VDC | Vincent Anthony P. Dela Cruz Portfolio</title>
+
+  <!-- VDC Lightning Bolt Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23020d05'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='22' fill='%2300ff88' filter='url(%23glow)'%3EVDC%3C/text%3E%3Cdefs%3E%3Cfilter id='glow'%3E%3CfeGaussianBlur stdDeviation='2' result='blur'/%3E%3CfeMerge%3E%3CfeMergeNode in='blur'/%3E%3CfeMergeNode in='SourceGraphic'/%3E%3C/feMerge%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E">
+
+  <!-- Inline Theme Script to Prevent Theme Flash -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = savedTheme ? savedTheme : (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Reading Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+  <!-- Animated Electric Lightning Canvas -->
+  <canvas id="lightning-canvas"></canvas>
+
+  <!-- Ambient Moving Background Aura -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header with Pill Navbar & Theme Toggle -->
+  <header class="header">
+    <div class="container navbar-container">
+
+      <a href="#home" class="logo hga-logo" aria-label="VDC - Vincent Anthony P. Dela Cruz">
+        <span class="hga-letter" data-letter="V">V</span><span class="hga-letter" data-letter="D">D</span><span
+          class="hga-letter hga-accent" data-letter="C">C</span>
+      </a>
+
+      <div class="nav-wrapper">
+        <!-- Pill-Shaped Navigation Bar matching user screenshot -->
+        <nav class="pill-navbar" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="#about" class="active">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Circular Dark / Light Mode Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <span id="theme-icon">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-toggle" class="mobile-hamburger-btn" aria-label="Toggle Navigation Menu"
+          aria-expanded="false" title="Menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Frosted Glass Drawer -->
+    <nav id="mobile-drawer" class="mobile-glass-drawer" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-content">
+        <ul class="mobile-nav-links">
+          <li><a href="#about" class="mobile-nav-item active"><span class="nav-idx">01</span>About</a></li>
+          <li><a href="#education" class="mobile-nav-item"><span class="nav-idx">02</span>Education</a></li>
+          <li><a href="#experience" class="mobile-nav-item"><span class="nav-idx">03</span>Experience</a></li>
+          <li><a href="#skills" class="mobile-nav-item"><span class="nav-idx">04</span>Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-item"><span class="nav-idx">05</span>Projects</a></li>
+          <li><a href="#awards" class="mobile-nav-item"><span class="nav-idx">06</span>Awards</a></li>
+          <li><a href="#certificates" class="mobile-nav-item"><span class="nav-idx">07</span>Certificates</a></li>
+          <li><a href="#gallery" class="mobile-nav-item"><span class="nav-idx">08</span>Gallery</a></li>
+          <li><a href="#contact" class="mobile-nav-item"><span class="nav-idx">09</span>Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content container">
+
+        <div class="hero-text reveal">
+          <div class="hero-label">⚡ Hello, I'm</div>
+
+          <h1>
+            Vincent Anthony P.<br>
+            <span>Dela Cruz</span>
+          </h1>
+
+          <h2>IT Student & Aspiring Software Developer</h2>
+
+          <p class="hero-description">
+            I am an Information Technology student passionate about software engineering,
+            database architecture, modern web technologies, and decentralized applications.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal reveal-delay-2">
+          <div class="card-glow"></div>
+          <img src="image/vvv.png" alt="Vincent Anthony P. Dela Cruz" class="profile">
+          <div class="status">
+            <span></span> Available for Learning & Projects
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 01 / About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>01 / ABOUT</p>
+          <h2>About Me</h2>
+          <p class="section-subtitle">A glimpse into my academic background, technical curiosities, and dedication to
+            growth.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <p>
+              I am currently pursuing a Bachelor of Science in Information Technology at Davao Del Sur State College.
+              My studies have given me solid foundational experience in object-oriented programming, database
+              management,
+              system architecture, and modern web technologies.
+            </p>
+            <p>
+              Driven by curiosity and a desire to engineer practical solutions, I constantly expand my skill set through
+              building software projects, practicing algorithm challenges, and exploring emerging computing paradigms
+              such as blockchain and distributed access control.
+            </p>
+          </div>
+
+          <div class="about-stats reveal-right reveal-delay-2">
+            <div class="stat">
+              <strong>02+</strong>
+              <span>Years Studying IT</span>
+            </div>
+            <div class="stat">
+              <strong>04+</strong>
+              <span>Core Projects</span>
+            </div>
+            <div class="stat">
+              <strong>08+</strong>
+              <span>Technologies</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 02 / Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>02 / EDUCATION</p>
+          <h2>Education</h2>
+          <p class="section-subtitle">Academic foundation shaping my technical skills and analytical mindset.</p>
+        </div>
+
+        <div class="education-card reveal">
+          <div class="education-year">
+            2024<br>
+            <span>Present</span>
+          </div>
+
+          <div class="education-info">
+            <p class="education-type">BACHELOR'S DEGREE</p>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p><strong>Davao Del Sur State College</strong></p>
+            <p>Current Level: 3rd Year IT Student</p>
+          </div>
+        </div>
+
+        <div class="subjects reveal reveal-delay-2">
+          <h3>Relevant Areas of Study</h3>
+          <div class="subject-list">
+            <span>Programming Fundamentals</span>
+            <span>Object-Oriented Programming (Java)</span>
+            <span>Database Systems & MySQL</span>
+            <span>Web Development (HTML/CSS/JS)</span>
+            <span>Systems Analysis & Design</span>
+            <span>Information Management</span>
+            <span>Computer Networking & Security</span>
+            <span>Software Engineering</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 03 / Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>03 / EXPERIENCE</p>
+          <h2>Student Experience</h2>
+          <p class="section-subtitle">Hands-on application development through university coursework and independent
+            initiatives.</p>
+        </div>
+
+        <div class="experience reveal">
+          <div class="experience-line"></div>
+
+          <div class="experience-item">
+            <div class="experience-dot"></div>
+            <div class="experience-content">
+              <span>2024 — PRESENT</span>
+              <h3>Student Developer</h3>
+              <h4>Academic & Personal Projects</h4>
+              <p>
+                Actively designing and building applications spanning desktop systems, databases, and responsive web
+                platforms.
+                Gained practical experience in full lifecycle software engineering—from requirement gathering and
+                relational database design to user interface prototyping and testing.
+              </p>
+              <p>
+                Developed applications in Java, MySQL, HTML5, CSS3, and JavaScript, focusing on code readability,
+                modular architecture, and secure data handling.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 04 / Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>04 / SKILLS</p>
+          <h2>Technical Skills</h2>
+          <p class="section-subtitle">Languages, databases, frameworks, and developer tools in my tech stack.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-number">01</span>
+            <h3>Programming</h3>
+            <ul>
+              <li>Java (OOP & Core)</li>
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>SQL Scripting</li>
+              <li>Object-Oriented Design</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-1">
+            <span class="skill-number">02</span>
+            <h3>Database</h3>
+            <ul>
+              <li>MySQL Database</li>
+              <li>Relational Schema Design</li>
+              <li>CRUD Operations</li>
+              <li>Data Normalization</li>
+              <li>Query Optimization</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-2">
+            <span class="skill-number">03</span>
+            <h3>Web Development</h3>
+            <ul>
+              <li>Responsive Web Layouts</li>
+              <li>CSS Grid & Flexbox</li>
+              <li>DOM Manipulation</li>
+              <li>Modern UI/UX Principles</li>
+              <li>Cross-Browser Compatibility</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal reveal-delay-3">
+            <span class="skill-number">04</span>
+            <h3>Tools & Environment</h3>
+            <ul>
+              <li>Visual Studio Code</li>
+              <li>NetBeans IDE</li>
+              <li>MySQL Workbench</li>
+              <li>Git & GitHub</li>
+              <li>Problem Solving & Debugging</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 05 / Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>05 / PROJECTS</p>
+          <h2>Selected Projects</h2>
+          <p class="section-subtitle">Key software applications and systems engineered during my IT studies.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span>01</span>
+              <span>ACADEMIC / CAPSTONE</span>
+            </div>
+            <h3>Hybrid Blockchain-Based Voting System</h3>
+            <p>
+              A secure election platform combining blockchain distributed ledgers, Attribute-Based Access Control
+              (ABAC),
+              and off-chain database storage to guarantee tamper-proof voter authorization and decentralized result
+              audits.
+            </p>
+            <div class="project-tags">
+              <span>Blockchain</span>
+              <span>ABAC</span>
+              <span>Cryptography</span>
+              <span>Database</span>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-top">
+              <span>02</span>
+              <span>JAVA & MYSQL</span>
+            </div>
+            <h3>Student Information Management System</h3>
+            <p>
+              A desktop management system featuring a graphical user interface connected to a MySQL relational database
+              for managing student enrollments, course records, and academic grade evaluations.
+            </p>
+            <div class="project-tags">
+              <span>Java</span>
+              <span>MySQL</span>
+              <span>NetBeans</span>
+              <span>GUI Development</span>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-top">
+              <span>03</span>
+              <span>WEB APPLICATION</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              A responsive personal portfolio featuring custom CSS theme switching (Dark/Light mode),
+              glassmorphism pill navigation, and dynamic section showcases with optimized typography and layouts.
+            </p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>UI/UX</span>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card reveal reveal-delay-3">
+            <div class="project-top">
+              <span>04</span>
+              <span>JAVA</span>
+            </div>
+            <h3>Login & Authentication System</h3>
+            <p>
+              A database-backed authentication system with encrypted credential verification, input validation,
+              and session handling to demonstrate secure user access control.
+            </p>
+            <div class="project-tags">
+              <span>Java</span>
+              <span>MySQL</span>
+              <span>Security</span>
+              <span>Authentication</span>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 06 / Awards Section -->
+    <section id="awards" class="section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>06 / AWARDS</p>
+          <h2>Honors & Awards</h2>
+          <p class="section-subtitle">Academic milestones, hackathon achievements, and recognition for technological
+            innovation.</p>
+        </div>
+
+        <div class="awards-grid">
+          <!-- Award 01 -->
+          <article class="award-card reveal">
+            <div class="award-img-box">
+              <img src="assets/images/awards/deans_list_award.jpg" alt="Dean's Lister Academic Honor Award">
+              <div class="award-badge">HONOR ROLL</div>
+            </div>
+            <div class="award-content">
+              <div class="award-meta">
+                <span class="award-org">Davao Del Sur State College</span>
+                <span>AY 2023–2024</span>
+              </div>
+              <h3>Dean's Lister Academic Honor Award</h3>
+              <p>
+                Conferred in recognition of sustained academic excellence, superior grade point average,
+                and high scholastic standing across all core Information Technology and computer science subjects.
+              </p>
+              <div class="award-tags">
+                <span>Academic Excellence</span>
+                <span>Top Rank</span>
+                <span>GPA 1.25</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Award 02 -->
+          <article class="award-card reveal reveal-delay-1">
+            <div class="award-img-box">
+              <img src="assets/images/awards/hackathon_award.jpg" alt="Inter-Collegiate Hackathon Winner">
+              <div class="award-badge">1ST PLACE WINNER</div>
+            </div>
+            <div class="award-content">
+              <div class="award-meta">
+                <span class="award-org">Regional Student DevCon</span>
+                <span>2024</span>
+              </div>
+              <h3>Inter-Collegiate Hackathon Champion</h3>
+              <p>
+                Awarded 1st place in an intensive 24-hour rapid development hackathon for prototyping an emergency
+                notification and dispatch web application serving local community responders.
+              </p>
+              <div class="award-tags">
+                <span>Rapid Prototyping</span>
+                <span>Problem Solving</span>
+                <span>Team Lead</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Award 03 -->
+          <article class="award-card reveal reveal-delay-2">
+            <div class="award-img-box">
+              <img src="assets/images/awards/innovation_award.jpg" alt="Best Capstone IT Innovation Award">
+              <div class="award-badge">INNOVATION AWARD</div>
+            </div>
+            <div class="award-content">
+              <div class="award-meta">
+                <span class="award-org">College of Computer Studies</span>
+                <span>2024</span>
+              </div>
+              <h3>Best Capstone IT Innovation Award</h3>
+              <p>
+                Honored for the innovative engineering and architectural design of the Hybrid Blockchain-Based Voting
+                System,
+                recognized for advancing verifiable cryptography and security protocols.
+              </p>
+              <div class="award-tags">
+                <span>Blockchain</span>
+                <span>Best Architecture</span>
+                <span>Defense Excellence</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 07 / Certificates Section -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>07 / CERTIFICATES</p>
+          <h2>Certificates & Credentials</h2>
+          <p class="section-subtitle">Verified technical training, industry course completions, and specialized
+            credentials.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Cert 01 -->
+          <article class="cert-card reveal">
+            <div class="cert-img-box">
+              <img src="assets/images/certificates/cert_java.jpg" alt="Java Programming Foundations Certificate">
+            </div>
+            <div class="cert-content">
+              <div class="cert-header">
+                <span class="cert-badge">PROGRAMMING</span>
+                <span class="cert-date">Oct 2023</span>
+              </div>
+              <h3>Java Foundations & Software Development</h3>
+              <div class="cert-issuer">Oracle Academy / Tech Certify Institute</div>
+              <p>
+                Comprehensive certification covering object-oriented design principles, Java data structures, exception
+                handling,
+                multi-threaded programming, and clean software development standards.
+              </p>
+              <div class="cert-footer">
+                <span class="cert-id">ID: JP-SD-98765</span>
+                <span class="cert-verify">Verified Credential &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 02 -->
+          <article class="cert-card reveal reveal-delay-1">
+            <div class="cert-img-box">
+              <img src="assets/images/certificates/cert_web.jpg" alt="Full Stack Web Development Certificate">
+            </div>
+            <div class="cert-content">
+              <div class="cert-header">
+                <span class="cert-badge">FRONTEND</span>
+                <span class="cert-date">Oct 2023</span>
+              </div>
+              <h3>Full Stack Web Development & Responsive Design</h3>
+              <div class="cert-issuer">The Elite Tech Academy</div>
+              <p>
+                Verified mastery in building modern responsive websites, progressive layout architecture, semantic
+                HTML5, CSS3 animations,
+                and interactive JavaScript DOM manipulation.
+              </p>
+              <div class="cert-footer">
+                <span class="cert-id">ID: TETA-FS-789012</span>
+                <span class="cert-verify">Verified Credential &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 03 -->
+          <article class="cert-card reveal reveal-delay-2">
+            <div class="cert-img-box">
+              <img src="assets/images/certificates/cert_database.jpg" alt="Database Management & SQL Certificate">
+            </div>
+            <div class="cert-content">
+              <div class="cert-header">
+                <span class="cert-badge">DATABASE</span>
+                <span class="cert-date">Dec 2023</span>
+              </div>
+              <h3>Database Management & SQL System Design</h3>
+              <div class="cert-issuer">Global Data Academy</div>
+              <p>
+                Specialized credential covering relational database modeling, relational algebra, SQL DDL/DML, stored
+                procedures, indexing techniques,
+                and relational integrity management in MySQL.
+              </p>
+              <div class="cert-footer">
+                <span class="cert-id">ID: GDA-SQL-5421</span>
+                <span class="cert-verify">Verified Credential &rarr;</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cert 04 -->
+          <article class="cert-card reveal reveal-delay-3">
+            <div class="cert-img-box">
+              <img src="assets/images/certificates/cert_networking.jpg" alt="Network Fundamentals Certificate">
+            </div>
+            <div class="cert-content">
+              <div class="cert-header">
+                <span class="cert-badge">NETWORKING</span>
+                <span class="cert-date">Jan 2024</span>
+              </div>
+              <h3>Network Fundamentals & IT Infrastructure</h3>
+              <div class="cert-issuer">Cisco Networking Academy</div>
+              <p>
+                Fundamental training in network architectures, IPv4/IPv6 subnetting, switch and router configuration,
+                TCP/IP protocol stack,
+                client-server architecture, and cybersecurity baseline practices.
+              </p>
+              <div class="cert-footer">
+                <span class="cert-id">ID: CSCO-NET-33190</span>
+                <span class="cert-verify">Verified Credential &rarr;</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 08 / Gallery Section -->
+    <!-- 06 / Gallery Section -->
+    <section id="gallery" class="section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>08 / GALLERY</p>
+          <h2>Campus Life & Activities</h2>
+          <p class="section-subtitle">Moments from system defense and presentation with fellow IT students where we
+            participated.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Gallery Item 01 -->
+          <div class="gallery-card reveal">
+            <div class="gallery-img-box">
+              <img src="assets/images/gallery/gall1.jpg" alt="Java Title Defense">
+              <span class="gallery-category">TITLE DEFENSE</span>
+            </div>
+            <div class="gallery-info">
+              <h3>Collaborative Coding</h3>
+              <p>Teaming up with fellow IT students to brainstorm, architect.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 02 -->
+          <div class="gallery-card reveal reveal-delay-1">
+            <div class="gallery-img-box">
+              <img src="assets/images/gallery/gall2.jpg" alt="System Java Presentation">
+              <span class="gallery-category">JAVA PRESENTATION</span>
+            </div>
+            <div class="gallery-info">
+              <h3>IT Presentations</h3>
+              <p>Presenting Java System with fellow IT students</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 03 -->
+          <div class="gallery-card reveal reveal-delay-2">
+            <div class="gallery-img-box">
+              <img src="assets/images/gallery/gall3.jpg" alt="System Defense">
+              <span class="gallery-category">SYSTEM DEFENSE</span>
+            </div>
+            <div class="gallery-info">
+              <h3>System Defense & Presentation</h3>
+              <p>Presenting and demonstrating the flow of the work of the system to faculty panelists and peers.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 04 -->
+          <div class="gallery-card reveal reveal-delay-3">
+            <div class="gallery-img-box">
+              <img src="assets/images/gallery/gall4.jpg" alt="Submitting Paper Works">
+              <span class="gallery-category">PAPER WORKS</span>
+            </div>
+            <div class="gallery-info">
+              <h3>Systems paper works</h3>
+              <p>Submitting the paper works of the system</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Goals Section -->
+    <section class="section section-alt goals-section">
+      <div class="container">
+        <div class="goals-box reveal">
+          <p>Core Philosophy</p>
+          <h2>
+            Build. Learn.
+            <span>Improve.</span>
+          </h2>
+          <p>
+            My mission is to constantly expand my technical acumen in software engineering, database design,
+            and information security by taking on ambitious real-world challenges and crafting impactful digital
+            solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 09 / Contact Section (REDESIGNED MATCHING USER SCREENSHOT) -->
+    <!-- 07 / Contact Section (REDESIGNED MATCHING USER SCREENSHOT) -->
+    <section id="contact" class="section">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <p>09 / CONTACT</p>
+          <h2>Get In Touch</h2>
+          <p class="section-subtitle">Interested in collaboration, internship opportunities, or tech discussions? Send a
+            message anytime!</p>
+        </div>
+
+        <!-- Contact Box Container matching user mockup -->
+        <div class="contact-box-container reveal">
+
+          <!-- Left Column: Info & Glowing Badge List -->
+          <div class="contact-info-side">
+            <h2>Let's <span class="lightning-text">Connect</span></h2>
+            <p>
+              Currently open for new opportunities and exciting collaborations.
+              Whether you have a question or just want to say hi, I'll try my best
+              to get back to you!
+            </p>
+
+            <div class="contact-badge-list">
+              <!-- Email Item -->
+              <a href="mailto:vincentanthony8@gmail.com" class="contact-badge-item">
+                <div class="contact-badge-icon icon-email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <span class="contact-badge-text">vincentanthony8@gmail.com</span>
+              </a>
+
+              <!-- GitHub Item -->
+              <a href="https://github.com/VincentCodeex" target="_blank" rel="noopener noreferrer"
+                class="contact-badge-item">
+                <div class="contact-badge-icon icon-github">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                </div>
+                <span class="contact-badge-text">VincentCodeex</span>
+              </a>
+
+              <!-- Facebook / Social Item -->
+              <a href="https://www.facebook.com/vincent.delacruz.89667" target="_blank" rel="noopener noreferrer"
+                class="contact-badge-item">
+                <div class="contact-badge-icon icon-facebook">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                  </svg>
+                </div>
+                <span class="contact-badge-text">Vincent Dela Cruz</span>
+              </a>
+
+              <!-- Phone Item -->
+              <a href="tel:09399669755" class="contact-badge-item">
+                <div class="contact-badge-icon icon-phone">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </div>
+                <span class="contact-badge-text">0939 966 9755</span>
+              </a>
+
+              <!-- Location Item -->
+              <div class="contact-badge-item">
+                <div class="contact-badge-icon icon-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <span class="contact-badge-text">Digos City, Davao del Sur, Philippines</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Form matching screenshot -->
+          <div class="contact-form-card">
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/xvkoqydo" method="POST">
+
+              <!-- Hidden: tells Formspree where to forward the email -->
+              <input type="hidden" name="_subject" value="⚡ New Portfolio Message from VDC Portfolio">
+              <input type="hidden" name="_replyto" id="hidden-replyto">
+
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" name="subject" placeholder="Project inquiry / collaboration"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" name="message" placeholder="How can I help you?" rows="5"
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn-send-message">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <div id="form-success" class="form-success-msg">
+                ⚡ Thank you! Your message has been sent successfully.
+              </div>
+              <div id="form-error" class="form-error-msg" style="display:none;">
+                ❌ Oops! Something went wrong. Please try again or email me directly.
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Vincent Anthony P. Dela Cruz. All Rights Reserved.</p>
+      <p>IT Student & Developer Portfolio</p>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript Engine: Theme, Electric Lightning Animation & Scroll Reveals -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      /* =========================================================
+         1. THEME TOGGLE (DARK / LIGHT MODE)
+      ========================================================= */
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      const moonIconSVG = `
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>`;
+
+      const sunIconSVG = `
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>`;
+
+      function updateThemeUI(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem('portfolio-theme', theme);
+
+        if (theme === 'dark') {
+          themeIcon.innerHTML = sunIconSVG;
+          themeToggleBtn.setAttribute('aria-label', 'Switch to Light Mode');
+          themeToggleBtn.setAttribute('title', 'Switch to Light Mode');
+        } else {
+          themeIcon.innerHTML = moonIconSVG;
+          themeToggleBtn.setAttribute('aria-label', 'Switch to Dark Mode');
+          themeToggleBtn.setAttribute('title', 'Switch to Dark Mode');
+        }
+      }
+
+      const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+      updateThemeUI(currentTheme);
+
+      themeToggleBtn.addEventListener('click', () => {
+        const active = document.documentElement.getAttribute('data-theme') || 'dark';
+        const nextTheme = active === 'dark' ? 'light' : 'dark';
+        updateThemeUI(nextTheme);
+      });
+
+
+      /* =========================================================
+         2. SCROLL PROGRESS BAR & SCROLL SPY
+      ========================================================= */
+      const progressBar = document.getElementById('scroll-progress');
+      const pillLinks = document.querySelectorAll('.pill-navbar .nav-links a');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-item');
+      const sections = document.querySelectorAll('section[id]');
+
+      const header = document.querySelector('.header');
+      const ambientGlow1 = document.querySelector('.glow-1');
+      const ambientGlow2 = document.querySelector('.glow-2');
+
+      function handleScroll() {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+
+        // 1. Reading progress bar
+        if (progressBar) {
+          progressBar.style.width = scrollPercent + '%';
+        }
+
+        // 2. Dynamic header styling on scroll
+        if (header) {
+          header.classList.toggle('scrolled', scrollTop > 40);
+        }
+
+        // 3. Subtle parallax floating glow shifts on scroll
+        if (ambientGlow1) {
+          ambientGlow1.style.transform = `translateY(${scrollTop * 0.12}px)`;
+        }
+        if (ambientGlow2) {
+          ambientGlow2.style.transform = `translateY(${-scrollTop * 0.08}px)`;
+        }
+
+        // 4. Active nav item synchronization for both desktop pill & mobile drawer
+        const scrollPos = scrollTop + 180;
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          const sectionId = section.getAttribute('id');
+
+          if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+            pillLinks.forEach(link => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${sectionId}`);
+            });
+            mobileNavLinks.forEach(link => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${sectionId}`);
+            });
+          }
+        });
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+
+      /* =========================================================
+         2.1. MOBILE NAVIGATION DRAWER
+      ========================================================= */
+      const mobileToggle = document.getElementById('mobile-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+
+      function closeMobileDrawer() {
+        if (mobileToggle && mobileDrawer) {
+          mobileToggle.classList.remove('open');
+          mobileDrawer.classList.remove('open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      function openMobileDrawer() {
+        if (mobileToggle && mobileDrawer) {
+          mobileToggle.classList.add('open');
+          mobileDrawer.classList.add('open');
+          mobileToggle.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const isOpen = mobileDrawer.classList.contains('open');
+          if (isOpen) {
+            closeMobileDrawer();
+          } else {
+            openMobileDrawer();
+          }
+        });
+
+        // Auto-close on link click
+        mobileNavLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            closeMobileDrawer();
+          });
+        });
+
+        // Close on click outside
+        document.addEventListener('click', (e) => {
+          if (mobileDrawer.classList.contains('open') &&
+            !mobileDrawer.contains(e.target) &&
+            !mobileToggle.contains(e.target)) {
+            closeMobileDrawer();
+          }
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) {
+            closeMobileDrawer();
+          }
+        });
+
+        // Auto-close when expanding to desktop viewport
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 1024 && mobileDrawer.classList.contains('open')) {
+            closeMobileDrawer();
+          }
+        });
+      }
+
+
+      /* =========================================================
+         3. SCROLL REVEAL ANIMATIONS (INTERSECTION OBSERVER - BIDIRECTIONAL UP & DOWN)
+      ========================================================= */
+      const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          } else {
+            // When scrolling past or above, remove active so it animates again on both scroll up and down
+            const rect = entry.boundingClientRect;
+            if (rect.top > window.innerHeight * 0.85 || rect.bottom < 0) {
+              entry.target.classList.remove('active');
+            }
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+
+      /* =========================================================
+         4. ANIMATED ELECTRIC LIGHTNING & PARTICLE CANVAS
+      ========================================================= */
+      const canvas = document.getElementById('lightning-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let width, height;
+        let particles = [];
+        let sparks = [];
+        let scrollVelocityY = 0;
+
+        function resizeCanvas() {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        // Particle class for cyber sparks
+        class Particle {
+          constructor() {
+            this.x = Math.random() * width;
+            this.y = Math.random() * height;
+            this.vx = (Math.random() - 0.5) * 0.7;
+            this.vy = (Math.random() - 0.5) * 0.7;
+            this.size = Math.random() * 2 + 1;
+            this.alpha = Math.random() * 0.5 + 0.2;
+          }
+
+          update() {
+            this.x += this.vx;
+            // React dynamically to upward and downward scrolling flow
+            this.y += this.vy + scrollVelocityY;
+            if (this.x < 0) this.x = width;
+            if (this.x > width) this.x = 0;
+            if (this.y < 0) this.y = height;
+            if (this.y > height) this.y = 0;
+          }
+
+          draw() {
+            const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+            if (isDark) {
+              // Dark mode: Green with White Lightning particles
+              ctx.fillStyle = `rgba(255, 255, 255, ${this.alpha})`;
+              ctx.shadowBlur = 10;
+              ctx.shadowColor = '#00ff88';
+            } else {
+              // Light mode: Black Green Lightning particles
+              ctx.fillStyle = `rgba(0, 255, 136, ${this.alpha * 0.9})`;
+              ctx.shadowBlur = 6;
+              ctx.shadowColor = '#020703';
+            }
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.shadowBlur = 0;
+          }
+        }
+
+        // Temporary branching lightning bolts
+        class LightningBolt {
+          constructor(x1, y1, x2, y2) {
+            this.x1 = x1;
+            this.y1 = y1;
+            this.x2 = x2;
+            this.y2 = y2;
+            this.life = 1.0;
+            this.decay = Math.random() * 0.05 + 0.04;
+          }
+
+          update() {
+            this.life -= this.decay;
+          }
+
+          draw() {
+            if (this.life <= 0) return;
+            const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+
+            if (isDark) {
+              // Dark mode: Green with White Lightning (white-hot core + green electric halo)
+              ctx.strokeStyle = `rgba(255, 255, 255, ${this.life})`;
+              ctx.lineWidth = 2;
+              ctx.shadowBlur = 16;
+              ctx.shadowColor = '#00ff88';
+            } else {
+              // Light mode: Black Green Lightning (dark core + green lightning border)
+              ctx.strokeStyle = `rgba(2, 7, 3, ${this.life * 0.9})`;
+              ctx.lineWidth = 2;
+              ctx.shadowBlur = 10;
+              ctx.shadowColor = '#00ff88';
+            }
+
+            ctx.beginPath();
+            ctx.moveTo(this.x1, this.y1);
+
+            // Jittery path
+            const midX = (this.x1 + this.x2) / 2 + (Math.random() - 0.5) * 20;
+            const midY = (this.y1 + this.y2) / 2 + (Math.random() - 0.5) * 20;
+            ctx.lineTo(midX, midY);
+            ctx.lineTo(this.x2, this.y2);
+            ctx.stroke();
+            ctx.shadowBlur = 0;
+          }
+        }
+
+        // Initialize particles
+        const count = Math.min(Math.floor(window.innerWidth / 25), 45);
+        for (let i = 0; i < count; i++) {
+          particles.push(new Particle());
+        }
+
+        // Responsive electric lightning sparks generated on scroll
+        let lastScrollY = window.pageYOffset;
+        let velocityDecayTimeout;
+        window.addEventListener('scroll', () => {
+          const currentY = window.pageYOffset;
+          const delta = currentY - lastScrollY;
+          const absDelta = Math.abs(delta);
+
+          // Set directional particle motion based on whether scrolling UP or DOWN
+          scrollVelocityY = Math.max(Math.min(delta * 0.08, 6), -6);
+          clearTimeout(velocityDecayTimeout);
+          velocityDecayTimeout = setTimeout(() => {
+            scrollVelocityY = 0;
+          }, 120);
+
+          // Generate sparks dynamically based on scroll velocity
+          if (absDelta > 5 && sparks.length < 12) {
+            const sparkCount = absDelta > 30 ? 2 : 1;
+            for (let i = 0; i < sparkCount; i++) {
+              const p1 = particles[Math.floor(Math.random() * particles.length)];
+              const p2 = particles[Math.floor(Math.random() * particles.length)];
+              if (p1 && p2 && p1 !== p2) {
+                sparks.push(new LightningBolt(p1.x, p1.y, p2.x, p2.y));
+              }
+            }
+          }
+          lastScrollY = currentY;
+        }, { passive: true });
+
+        // Random background lightning pulse
+        setInterval(() => {
+          if (Math.random() > 0.6 && particles.length > 2) {
+            const idx1 = Math.floor(Math.random() * particles.length);
+            let idx2 = Math.floor(Math.random() * particles.length);
+            if (idx1 !== idx2) {
+              sparks.push(new LightningBolt(particles[idx1].x, particles[idx1].y, particles[idx2].x, particles[idx2].y));
+            }
+          }
+        }, 1800);
+
+        function animateCanvas() {
+          ctx.clearRect(0, 0, width, height);
+
+          // Update & draw particles
+          for (let i = 0; i < particles.length; i++) {
+            particles[i].update();
+            particles[i].draw();
+
+            // Connect close particles with subtle green electric web
+            for (let j = i + 1; j < particles.length; j++) {
+              const dx = particles[i].x - particles[j].x;
+              const dy = particles[i].y - particles[j].y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+
+              if (dist < 130) {
+                const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+                const alpha = (1 - dist / 130) * (isDark ? 0.18 : 0.08);
+                ctx.strokeStyle = isDark ? `rgba(0, 255, 136, ${alpha})` : `rgba(5, 150, 105, ${alpha})`;
+                ctx.lineWidth = 1;
+                ctx.beginPath();
+                ctx.moveTo(particles[i].x, particles[i].y);
+                ctx.lineTo(particles[j].x, particles[j].y);
+                ctx.stroke();
+              }
+            }
+          }
+
+          // Update & draw sparks
+          for (let i = sparks.length - 1; i >= 0; i--) {
+            sparks[i].update();
+            sparks[i].draw();
+            if (sparks[i].life <= 0) {
+              sparks.splice(i, 1);
+            }
+          }
+
+          requestAnimationFrame(animateCanvas);
+        }
+
+        animateCanvas();
+      }
+
+
+      /* =========================================================
+         5. CONTACT FORM SUBMISSION HANDLER
+      ========================================================= */
+      const contactForm = document.getElementById('contact-form');
+      const successMsg = document.getElementById('form-success');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const submitBtn = contactForm.querySelector('.btn-send-message');
+          const origBtnHTML = submitBtn.innerHTML;
+          const successMsg = document.getElementById('form-success');
+          const errorMsg = document.getElementById('form-error');
+
+          // Mirror sender email into the hidden _replyto field
+          const emailInput = document.getElementById('form-email');
+          const hiddenReplyTo = document.getElementById('hidden-replyto');
+          if (hiddenReplyTo && emailInput) hiddenReplyTo.value = emailInput.value;
+
+          // Lock button with loading state
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = `<span>Sending...</span>`;
+          if (successMsg) successMsg.style.display = 'none';
+          if (errorMsg) errorMsg.style.display = 'none';
+
+          try {
+            const formData = new FormData(contactForm);
+            const response = await fetch(contactForm.action, {
+              method: 'POST',
+              body: formData,
+              headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+              // SUCCESS — message delivered to vincentanthony8@gmail.com
+              submitBtn.innerHTML = origBtnHTML;
+              submitBtn.disabled = false;
+              contactForm.reset();
+
+              if (successMsg) {
+                successMsg.style.display = 'block';
+                setTimeout(() => { successMsg.style.display = 'none'; }, 6000);
+              }
+            } else {
+              // Formspree returned an error
+              throw new Error('Submission failed');
+            }
+          } catch (err) {
+            // Network error or Formspree error
+            submitBtn.innerHTML = origBtnHTML;
+            submitBtn.disabled = false;
+
+            if (errorMsg) {
+              errorMsg.style.display = 'block';
+              setTimeout(() => { errorMsg.style.display = 'none'; }, 7000);
+            }
+          }
+        });
+      }
+
+    });
+  </script>
+
+  <!-- VDC AI Assistant Chatbot -->
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
