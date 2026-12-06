@@ -615,7 +615,7 @@
               <span>04</span>
               <span>LARAVEL &amp; XGBOOST DSS</span>
             </div>
-            <a href="http://sadacos.test" target="_blank" rel="noopener noreferrer" class="project-img-link" title="Click to launch SADACO Credit Decision Support &amp; Facilities System">
+            <a href="https://sadaco-credit-dss.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-img-link" title="Click to launch SADACO Credit Decision Support &amp; Facilities System">
               <div class="project-img-box">
                 <img src="image/project-sadaco-dss.jpg" alt="SADACO Credit Decision Support &amp; Facilities System Portal" loading="lazy">
                 <span class="project-category-badge">COOPERATIVE DSS</span>
@@ -626,7 +626,7 @@
               </div>
             </a>
             <h3>
-              <a href="http://sadacos.test" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open SADACO Credit Decision Support &amp; Facilities System">
+              <a href="https://sadaco-credit-dss.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open SADACO Credit Decision Support &amp; Facilities System">
                 <span>SADACO Credit Decision Support &amp; Facilities System</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
@@ -663,7 +663,7 @@
               <span>Decision Support</span>
             </div>
             <div class="project-card-footer">
-              <a href="http://sadacos.test" target="_blank" rel="noopener noreferrer" class="btn-launch-project" aria-label="Launch SADACO Credit DSS">
+              <a href="https://sadaco-credit-dss.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-project" aria-label="Launch SADACO Credit DSS">
                 <span>Launch System</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
@@ -2207,7 +2207,7 @@
   </script>
 
   <!-- VDC AI Assistant Chatbot -->
-  <script src="js/script.js?v=2.8"></script>
+  <script src="js/script.js?v=2.9"></script>
 
 </body>
 
