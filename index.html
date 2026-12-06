@@ -396,7 +396,7 @@
               <span>01</span>
               <span>LARAVEL &amp; BIOMETRICS</span>
             </div>
-            <a href="http://churchattendance.test" target="_blank" rel="noopener noreferrer" class="project-img-link" title="Click to launch Church Attendance &amp; Parish Management System">
+            <a href="https://church-attendance-system-jlfs.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-img-link" title="Click to launch Church Attendance &amp; Parish Management System">
               <div class="project-img-box">
                 <img src="image/project-church-attendance-login.jpg" alt="Our Lady of Fatima Parish Attendance System Login Screen" loading="lazy">
                 <span class="project-category-badge">PARISH MANAGEMENT</span>
@@ -407,7 +407,7 @@
               </div>
             </a>
             <h3>
-              <a href="http://churchattendance.test" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open Church Attendance &amp; Parish Management System">
+              <a href="https://church-attendance-system-jlfs.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-title-link" title="Open Church Attendance &amp; Parish Management System">
                 <span>Church Attendance &amp; Parish Management System</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
@@ -444,7 +444,7 @@
               <span>RBAC Security</span>
             </div>
             <div class="project-card-footer">
-              <a href="http://churchattendance.test" target="_blank" rel="noopener noreferrer" class="btn-launch-project" aria-label="Launch Church Attendance System">
+              <a href="https://church-attendance-system-jlfs.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-launch-project" aria-label="Launch Church Attendance System">
                 <span>Launch System</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
@@ -2207,7 +2207,7 @@
   </script>
 
   <!-- VDC AI Assistant Chatbot -->
-  <script src="js/script.js?v=2.7"></script>
+  <script src="js/script.js?v=2.8"></script>
 
 </body>
 
