@@ -25,7 +25,8 @@ mkdir -p storage/app/public/media \
          storage/framework/sessions \
          storage/framework/views \
          storage/logs \
-         bootstrap/cache
+         bootstrap/cache \
+         database
 
 rm -rf public/css public/js public/image public/storage
 ln -s /var/www/html/css public/css
@@ -33,24 +34,35 @@ ln -s /var/www/html/js public/js
 ln -s /var/www/html/image public/image
 php artisan storage:link || ln -s /var/www/html/storage/app/public public/storage
 
+# Automatically initialize SQLite file when DB_CONNECTION is sqlite (or no DB_URL is set)
+if [ "${DB_CONNECTION:-sqlite}" = "sqlite" ] || [ -z "${DB_URL}${DB_HOST}" ]; then
+  export DB_CONNECTION=sqlite
+  export DB_DATABASE="${DB_DATABASE:-/var/www/html/database/database.sqlite}"
+  touch "$DB_DATABASE"
+  chown www-data:www-data /var/www/html/database "$DB_DATABASE"
+  chmod 664 "$DB_DATABASE"
+fi
+
 chown -R www-data:www-data storage bootstrap/cache
 chmod -R 775 storage bootstrap/cache
 
-# Wait briefly for managed PostgreSQL if still booting, then migrate & seed if empty
-php -r '
-for ($i = 0; $i < 15; $i++) {
-    try {
-        require "vendor/autoload.php";
-        $app = require "bootstrap/app.php";
-        $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
-        Illuminate\Support\Facades\DB::connection()->getPdo();
-        exit(0);
-    } catch (Throwable $e) {
-        fwrite(STDERR, "Waiting for database (" . ($i + 1) . "/15): " . $e->getMessage() . "\n");
-        sleep(2);
-    }
-}
-'
+# Wait briefly if external PostgreSQL is configured and still starting up
+if [ "$DB_CONNECTION" = "pgsql" ]; then
+  php -r '
+  for ($i = 0; $i < 15; $i++) {
+      try {
+          require "vendor/autoload.php";
+          $app = require "bootstrap/app.php";
+          $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
+          Illuminate\Support\Facades\DB::connection()->getPdo();
+          exit(0);
+      } catch (Throwable $e) {
+          fwrite(STDERR, "Waiting for database (" . ($i + 1) . "/15): " . $e->getMessage() . "\n");
+          sleep(2);
+      }
+  }
+  '
+fi
 
 php artisan migrate --force
 
@@ -77,6 +89,9 @@ foreach (App\Models\PortfolioMedia::all() as $media) {
 '
 
 chown -R www-data:www-data storage bootstrap/cache
+if [ "$DB_CONNECTION" = "sqlite" ] && [ -f "$DB_DATABASE" ]; then
+  chown www-data:www-data /var/www/html/database "$DB_DATABASE"
+fi
 
 php artisan config:clear
 php artisan route:cache

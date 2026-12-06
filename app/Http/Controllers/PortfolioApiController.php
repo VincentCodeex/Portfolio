@@ -23,7 +23,7 @@ class PortfolioApiController extends Controller
         if ($request->filled('category')) {
             $cat = trim($request->input('category'));
             if ($cat !== 'ALL') {
-                $query->where('category', 'ilike', "%{$cat}%");
+                $query->where('category', $this->likeOperator(), "%{$cat}%");
             }
         }
 

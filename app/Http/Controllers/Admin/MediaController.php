@@ -17,9 +17,10 @@ class MediaController extends Controller
 
         if ($request->filled('search')) {
             $search = trim($request->input('search'));
-            $query->where(function ($q) use ($search) {
-                $q->where('file_name', 'ilike', "%{$search}%")
-                    ->orWhere('caption', 'ilike', "%{$search}%");
+            $like = $this->likeOperator();
+            $query->where(function ($q) use ($search, $like) {
+                $q->where('file_name', $like, "%{$search}%")
+                    ->orWhere('caption', $like, "%{$search}%");
             });
         }
 

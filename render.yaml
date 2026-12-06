@@ -1,8 +1,4 @@
-databases:
-  - name: portfolio-db
-    databaseName: portfolio
-    user: portfolio_user
-    plan: free
+version: "1"
 
 services:
   - type: web
@@ -21,13 +17,9 @@ services:
       - key: APP_KEY
         generateValue: true
       - key: DB_CONNECTION
-        value: pgsql
-      - key: DB_URL
-        fromDatabase:
-          name: portfolio-db
-          property: connectionString
-      - key: DB_SSLMODE
-        value: require
+        value: sqlite
+      - key: DB_DATABASE
+        value: /var/www/html/database/database.sqlite
       - key: SESSION_DRIVER
         value: database
       - key: SESSION_SECURE_COOKIE

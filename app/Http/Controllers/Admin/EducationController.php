@@ -15,13 +15,15 @@ class EducationController extends Controller
     {
         $query = PortfolioContent::education()->with(['media', 'primaryMedia']);
 
+        $like = $this->likeOperator();
+
         if ($request->filled('search')) {
             $search = trim($request->input('search'));
-            $query->where(function ($q) use ($search) {
-                $q->where('title', 'ilike', "%{$search}%")
-                    ->orWhere('subtitle', 'ilike', "%{$search}%")
-                    ->orWhere('academic_year', 'ilike', "%{$search}%")
-                    ->orWhere('description', 'ilike', "%{$search}%");
+            $query->where(function ($q) use ($search, $like) {
+                $q->where('title', $like, "%{$search}%")
+                    ->orWhere('subtitle', $like, "%{$search}%")
+                    ->orWhere('academic_year', $like, "%{$search}%")
+                    ->orWhere('description', $like, "%{$search}%");
             });
         }
 
@@ -33,7 +35,7 @@ class EducationController extends Controller
         if ($request->filled('category')) {
             $cat = trim($request->input('category'));
             if ($cat !== 'ALL' && $cat !== '') {
-                $query->where('category', 'ilike', "%{$cat}%");
+                $query->where('category', $like, "%{$cat}%");
             }
         }
 
