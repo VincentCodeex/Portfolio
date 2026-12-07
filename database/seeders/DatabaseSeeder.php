@@ -6,6 +6,7 @@ use App\Models\PortfolioContent;
 use App\Models\PortfolioMedia;
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
@@ -24,6 +25,60 @@ class DatabaseSeeder extends Seeder
                 'email_verified_at' => now(),
             ]
         );
+
+        // 1b. Seed directly from exported local portfolio snapshot when available
+        $snapshotPath = database_path('seeders/portfolio_snapshot.json');
+        $forceSnapshot = filter_var(env('FORCE_SNAPSHOT_SEED', false), FILTER_VALIDATE_BOOLEAN);
+        if (file_exists($snapshotPath) && ($forceSnapshot || PortfolioContent::count() === 0)) {
+            $records = json_decode(file_get_contents($snapshotPath), true);
+            if (is_array($records) && count($records) > 0) {
+                Storage::disk('public')->makeDirectory('media');
+
+                DB::transaction(function () use ($records) {
+                    DB::table('portfolio_media')->delete();
+                    DB::table('portfolio_contents')->delete();
+
+                    foreach ($records as $item) {
+                        $content = PortfolioContent::create([
+                            'section' => $item['section'],
+                            'title' => $item['title'],
+                            'subtitle' => $item['subtitle'] ?? null,
+                            'academic_year' => $item['academic_year'] ?? null,
+                            'location' => $item['location'] ?? null,
+                            'category' => $item['category'] ?? null,
+                            'description' => $item['description'] ?? null,
+                            'highlights' => $item['highlights'] ?? [],
+                            'is_published' => (bool) ($item['is_published'] ?? true),
+                            'sort_order' => (int) ($item['sort_order'] ?? 0),
+                        ]);
+
+                        foreach (($item['media'] ?? []) as $idx => $m) {
+                            $srcRel = $m['source_image'] ?? $m['file_name'] ?? null;
+                            $sourceFullPath = $srcRel ? base_path('image/' . ltrim($srcRel, '/')) : null;
+                            $destPath = $m['file_path'] ?? ('media/' . basename((string) $srcRel));
+
+                            if ($sourceFullPath && file_exists($sourceFullPath)) {
+                                Storage::disk('public')->put($destPath, file_get_contents($sourceFullPath));
+                            }
+
+                            PortfolioMedia::create([
+                                'portfolio_content_id' => $content->id,
+                                'file_name' => $m['file_name'] ?? basename($destPath),
+                                'file_path' => $destPath,
+                                'media_type' => $m['media_type'] ?? 'image',
+                                'mime_type' => $m['mime_type'] ?? 'image/jpeg',
+                                'file_size' => (int) ($m['file_size'] ?? ($sourceFullPath && file_exists($sourceFullPath) ? filesize($sourceFullPath) : 0)),
+                                'caption' => $m['caption'] ?? null,
+                                'is_primary' => (bool) ($m['is_primary'] ?? false),
+                                'sort_order' => (int) ($m['sort_order'] ?? ($idx + 1)),
+                            ]);
+                        }
+                    }
+                });
+
+                return;
+            }
+        }
 
         // Helper to copy local image from image/ directory into storage/app/public/media/
         $copyMedia = function ($contentId, $srcFilename, $caption, $isPrimary = false, $sortOrder = 0) {

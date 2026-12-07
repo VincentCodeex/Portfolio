@@ -628,7 +628,7 @@
         if (!container) return;
 
         try {
-            const res = await fetch(`${API_BASE}/api/portfolio/education`, { headers: { 'Accept': 'application/json' } });
+            const res = await fetch(`${API_BASE}/api/portfolio/education`, { cache: 'no-store', headers: { 'Accept': 'application/json' } });
             if (!res.ok) return;
             const json = await res.json();
             const records = json.data;
@@ -890,7 +890,7 @@
         if (!trackLeft || !trackRight) return;
 
         try {
-            const res = await fetch(`${API_BASE}/api/portfolio/extracurricular`, { headers: { 'Accept': 'application/json' } });
+            const res = await fetch(`${API_BASE}/api/portfolio/extracurricular`, { cache: 'no-store', headers: { 'Accept': 'application/json' } });
             if (!res.ok) return;
             const json = await res.json();
             const records = json.data;
@@ -1014,7 +1014,7 @@
         if (!grid) return;
 
         try {
-            const res = await fetch(`${API_BASE}/api/portfolio/campus-life`, { headers: { 'Accept': 'application/json' } });
+            const res = await fetch(`${API_BASE}/api/portfolio/campus-life`, { cache: 'no-store', headers: { 'Accept': 'application/json' } });
             if (!res.ok) return;
             const json = await res.json();
             const records = json.data;

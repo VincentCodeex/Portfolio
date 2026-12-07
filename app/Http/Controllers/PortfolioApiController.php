@@ -9,6 +9,14 @@ use Illuminate\Http\Request;
 
 class PortfolioApiController extends Controller
 {
+    private function noCacheJson(array $payload): JsonResponse
+    {
+        return response()->json($payload)
+            ->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')
+            ->header('Pragma', 'no-cache')
+            ->header('Expires', '0');
+    }
+
     /**
      * Get published education records with associated media.
      */
@@ -27,11 +35,9 @@ class PortfolioApiController extends Controller
             }
         }
 
-        $records = $query->get();
-
-        return response()->json([
+        return $this->noCacheJson([
             'success' => true,
-            'data' => $records,
+            'data' => $query->get(),
         ]);
     }
 
@@ -50,11 +56,9 @@ class PortfolioApiController extends Controller
             $query->where('category', $request->input('category'));
         }
 
-        $records = $query->get();
-
-        return response()->json([
+        return $this->noCacheJson([
             'success' => true,
-            'data' => $records,
+            'data' => $query->get(),
         ]);
     }
 
@@ -73,11 +77,9 @@ class PortfolioApiController extends Controller
             $query->where('category', $request->input('category'));
         }
 
-        $records = $query->get();
-
-        return response()->json([
+        return $this->noCacheJson([
             'success' => true,
-            'data' => $records,
+            'data' => $query->get(),
         ]);
     }
 
@@ -94,11 +96,9 @@ class PortfolioApiController extends Controller
             $query->where('media_type', $request->input('type'));
         }
 
-        $media = $query->orderBy('sort_order', 'asc')->orderBy('id', 'asc')->get();
-
-        return response()->json([
+        return $this->noCacheJson([
             'success' => true,
-            'data' => $media,
+            'data' => $query->orderBy('sort_order', 'asc')->orderBy('id', 'asc')->get(),
         ]);
     }
 
@@ -111,7 +111,7 @@ class PortfolioApiController extends Controller
             ->with(['media'])
             ->findOrFail($id);
 
-        return response()->json([
+        return $this->noCacheJson([
             'success' => true,
             'data' => $content,
         ]);

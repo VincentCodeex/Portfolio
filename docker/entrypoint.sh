@@ -71,16 +71,39 @@ require "vendor/autoload.php";
 $app = require "bootstrap/app.php";
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 
-if (App\Models\User::count() === 0 || App\Models\PortfolioContent::count() === 0) {
+$markerFile = storage_path("app/.synced_commit");
+$currentCommit = getenv("RENDER_GIT_COMMIT") ?: "local";
+$lastCommit = file_exists($markerFile) ? trim(file_get_contents($markerFile)) : "";
+
+if (App\Models\User::count() === 0 || App\Models\PortfolioContent::count() === 0 || ($currentCommit !== "local" && $currentCommit !== $lastCommit)) {
+    putenv("FORCE_SNAPSHOT_SEED=true");
+    $_ENV["FORCE_SNAPSHOT_SEED"] = "true";
     Illuminate\Support\Facades\Artisan::call("db:seed", ["--class" => "DatabaseSeeder", "--force" => true]);
     echo Illuminate\Support\Facades\Artisan::output();
+    @file_put_contents($markerFile, $currentCommit);
 }
 
-// Restore seeded image files into ephemeral storage/app/public if container restarted
+// Restore seeded/snapshot media files into ephemeral storage/app/public if container restarted
 Illuminate\Support\Facades\Storage::disk("public")->makeDirectory("media");
+$snapshotFile = database_path("seeders/portfolio_snapshot.json");
+$snapshotSources = [];
+if (file_exists($snapshotFile)) {
+    foreach (json_decode(file_get_contents($snapshotFile), true) ?: [] as $rec) {
+        foreach ($rec["media"] ?? [] as $m) {
+            if (!empty($m["file_path"]) && !empty($m["source_image"])) {
+                $snapshotSources[$m["file_path"]] = $m["source_image"];
+            }
+        }
+    }
+}
+
 foreach (App\Models\PortfolioMedia::all() as $media) {
     if ($media->file_path && !str_starts_with($media->file_path, "http") && !Illuminate\Support\Facades\Storage::disk("public")->exists($media->file_path)) {
-        $fallback = base_path("image/" . $media->file_name);
+        $relSource = $snapshotSources[$media->file_path] ?? $media->file_name;
+        $fallback = base_path("image/" . ltrim($relSource, "/"));
+        if (!file_exists($fallback)) {
+            $fallback = base_path("image/uploads/" . basename($media->file_path));
+        }
         if (file_exists($fallback)) {
             Illuminate\Support\Facades\Storage::disk("public")->put($media->file_path, file_get_contents($fallback));
         }

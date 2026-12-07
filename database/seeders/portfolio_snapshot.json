@@ -1,0 +1,781 @@
+[
+    {
+        "section": "campus_life",
+        "title": "Collaborative Coding",
+        "subtitle": "Brainstorming software logic, peer programming, and bug hunting",
+        "academic_year": "2024 — PRESENT",
+        "location": "DSSC IT Computer Laboratory & Campus Grounds",
+        "category": "COLLABORATIVE CODING",
+        "description": "Collaborating with fellow IT students to brainstorm solutions, share technical knowledge, and solve programming problems as a team. Exploring clean architecture, algorithm efficiency, and collaborative git workflows.",
+        "highlights": [
+            "Peer Programming & Pair Debugging",
+            "Algorithm Optimization Discussions",
+            "Outdoor Study & Fellowship Sessions",
+            "Hands-on IDE Development"
+        ],
+        "is_published": true,
+        "sort_order": 1,
+        "media": [
+            {
+                "source_image": "campus-collaborative-coding-1.jpg",
+                "file_name": "campus-collaborative-coding-1.jpg",
+                "file_path": "media/campus-collaborative-coding-1-MAM9GJ.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 440333,
+                "caption": "Team coding and brainstorming session outdoors on campus grounds",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "campus-collaborative-coding-2.jpg",
+                "file_name": "campus-collaborative-coding-2.jpg",
+                "file_path": "media/campus-collaborative-coding-2-aQkNlb.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 429103,
+                "caption": "Student fellowship and interactive programming discussion",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "campus-collaborative-coding-3.jpg",
+                "file_name": "campus-collaborative-coding-3.jpg",
+                "file_path": "media/campus-collaborative-coding-3-drXZ5b.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 372983,
+                "caption": "Hands-on code execution and logic testing inside the IDE",
+                "is_primary": false,
+                "sort_order": 3
+            }
+        ]
+    },
+    {
+        "section": "campus_life",
+        "title": "System Defense Presentation",
+        "subtitle": "Presenting software architecture and answering faculty panel inquiries",
+        "academic_year": "2025",
+        "location": "DSSC IT Defense Hall",
+        "category": "SYSTEM DEFENSE",
+        "description": "Presenting and defending technical projects, demonstrating system workflows, and answering technical questions from instructors and panelists. Explaining backend security, relational schemas, and responsive UI components.",
+        "highlights": [
+            "BotoWars Real-Time System Demo",
+            "Admin Panel Architecture Defense",
+            "Addressing Faculty Panelist Feedback",
+            "Demonstrating Database Schema Integrity"
+        ],
+        "is_published": true,
+        "sort_order": 2,
+        "media": [
+            {
+                "source_image": "campus-system-defense-2.jpg",
+                "file_name": "campus-system-defense-2.jpg",
+                "file_path": "media/campus-system-defense-2-QgcbUb.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 322541,
+                "caption": "Live demonstration of the BotoWars gaming & polling system workflow",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "campus-system-defense-1.png",
+                "file_name": "campus-system-defense-1.png",
+                "file_path": "media/campus-system-defense-1-y9pbQF.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 1022072,
+                "caption": "Technical walkthrough of the administrative dashboard and role authorization",
+                "is_primary": false,
+                "sort_order": 2
+            }
+        ]
+    },
+    {
+        "section": "campus_life",
+        "title": "System Paper Works",
+        "subtitle": "Formulating architecture diagrams, user manuals, and technical reports",
+        "academic_year": "2025",
+        "location": "DSSC IT Department",
+        "category": "SYSTEM DOCUMENTATION",
+        "description": "Preparing comprehensive system documentation, architecture diagrams, user manuals, and technical reports for software projects. Synthesizing capstone documentation and thesis manuscripts with rigor and precision.",
+        "highlights": [
+            "AyudaChain Capstone Title & Abstract Formulation",
+            "UML Class & ERD Relational Diagrams",
+            "Printed and Hardbound Thesis Manuscripts",
+            "Technical Standards & IEEE Documentation"
+        ],
+        "is_published": true,
+        "sort_order": 3,
+        "media": [
+            {
+                "source_image": "campus-paper-works-4.jpg",
+                "file_name": "campus-paper-works-4.jpg",
+                "file_path": "media/campus-paper-works-4-X7WlMN.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 425117,
+                "caption": "Complete set of printed and hardbound project documentation copies",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "campus-paper-works-3.jpg",
+                "file_name": "campus-paper-works-3.jpg",
+                "file_path": "media/campus-paper-works-3-d0eIof.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 393291,
+                "caption": "Bound technical manuscripts ready for faculty evaluation on table",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "campus-paper-works-1.png",
+                "file_name": "campus-paper-works-1.png",
+                "file_path": "media/campus-paper-works-1-1J9gsP.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 644845,
+                "caption": "AyudaChain capstone manuscript official title page and abstract",
+                "is_primary": false,
+                "sort_order": 3
+            }
+        ]
+    },
+    {
+        "section": "education",
+        "title": "Bachelor of Science in Information Technology",
+        "subtitle": "Davao Del Sur State College (DSSC)",
+        "academic_year": "2024 — PRESENT",
+        "location": "Digos City, Davao del Sur",
+        "category": "COLLEGE",
+        "description": "Currently pursuing my 3rd year in BSIT. Focused on core software engineering principles, data structures & algorithms, database systems, object-oriented programming, and distributed systems.",
+        "highlights": [
+            "OOP in Java",
+            "Database Systems (MySQL)",
+            "Web Development",
+            "Networking & Security",
+            "Systems Analysis & Design"
+        ],
+        "is_published": true,
+        "sort_order": 1,
+        "media": [
+            {
+                "source_image": "dssc-logo.png",
+                "file_name": "dssc-logo.png",
+                "file_path": "media/dssc-logo-GSvSRW.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 227565,
+                "caption": "Davao Del Sur State College Emblem",
+                "is_primary": true,
+                "sort_order": 1
+            }
+        ]
+    },
+    {
+        "section": "education",
+        "title": "Senior High School — General Academic Strand (GAS)",
+        "subtitle": "Ruparan National High School",
+        "academic_year": "2022 — 2024",
+        "location": "Digos City, Davao del Sur",
+        "category": "HIGH_SCHOOL",
+        "description": "Graduated under the Academic Track — General Academic Strand (GAS). Developed a multidisciplinary foundation across humanities, social sciences, practical research, analytical reasoning, and core academic communication.",
+        "highlights": [
+            "General Academic Strand (GAS)",
+            "Practical Research & Academic Writing",
+            "Humanities & Social Sciences",
+            "Analytical & Critical Thinking"
+        ],
+        "is_published": true,
+        "sort_order": 3,
+        "media": [
+            {
+                "source_image": "shs-ruparan-logo.jpg",
+                "file_name": "shs-ruparan-logo.jpg",
+                "file_path": "media/shs-ruparan-logo.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 115702,
+                "caption": "Ruparan National High School Official Seal",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349016-y_84566b4012e9.jpg",
+                "file_name": "photo_6100486322662349016_y.jpg",
+                "file_path": "media/photo-6100486322662349016-y_84566b4012e9.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 145834,
+                "caption": "photo_6100486322662349016_y",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349001-y_30cba1a16d1e.jpg",
+                "file_name": "photo_6100486322662349001_y.jpg",
+                "file_path": "media/photo-6100486322662349001-y_30cba1a16d1e.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 129419,
+                "caption": "photo_6100486322662349001_y",
+                "is_primary": false,
+                "sort_order": 3
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349002-y_c0c8acb1d71d.jpg",
+                "file_name": "photo_6100486322662349002_y.jpg",
+                "file_path": "media/photo-6100486322662349002-y_c0c8acb1d71d.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 185328,
+                "caption": "photo_6100486322662349002_y",
+                "is_primary": false,
+                "sort_order": 4
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349003-y_9c467c0eea5e.jpg",
+                "file_name": "photo_6100486322662349003_y.jpg",
+                "file_path": "media/photo-6100486322662349003-y_9c467c0eea5e.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 126537,
+                "caption": "photo_6100486322662349003_y",
+                "is_primary": false,
+                "sort_order": 5
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349004-y_1a8b885f2718.jpg",
+                "file_name": "photo_6100486322662349004_y.jpg",
+                "file_path": "media/photo-6100486322662349004-y_1a8b885f2718.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 126015,
+                "caption": "photo_6100486322662349004_y",
+                "is_primary": false,
+                "sort_order": 6
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349005-y_aecd8e7abe3b.jpg",
+                "file_name": "photo_6100486322662349005_y.jpg",
+                "file_path": "media/photo-6100486322662349005-y_aecd8e7abe3b.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 180874,
+                "caption": "photo_6100486322662349005_y",
+                "is_primary": false,
+                "sort_order": 7
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349006-y_8978fab9b83e.jpg",
+                "file_name": "photo_6100486322662349006_y.jpg",
+                "file_path": "media/photo-6100486322662349006-y_8978fab9b83e.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 163476,
+                "caption": "photo_6100486322662349006_y",
+                "is_primary": false,
+                "sort_order": 8
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349007-y_23f04813bd00.jpg",
+                "file_name": "photo_6100486322662349007_y.jpg",
+                "file_path": "media/photo-6100486322662349007-y_23f04813bd00.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 117256,
+                "caption": "photo_6100486322662349007_y",
+                "is_primary": false,
+                "sort_order": 9
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349008-y_7467d2737b27.jpg",
+                "file_name": "photo_6100486322662349008_y.jpg",
+                "file_path": "media/photo-6100486322662349008-y_7467d2737b27.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 144117,
+                "caption": "photo_6100486322662349008_y",
+                "is_primary": false,
+                "sort_order": 10
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349009-y_a1289c77772b.jpg",
+                "file_name": "photo_6100486322662349009_y.jpg",
+                "file_path": "media/photo-6100486322662349009-y_a1289c77772b.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 150227,
+                "caption": "photo_6100486322662349009_y",
+                "is_primary": false,
+                "sort_order": 11
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349010-y_4d39de31e926.jpg",
+                "file_name": "photo_6100486322662349010_y.jpg",
+                "file_path": "media/photo-6100486322662349010-y_4d39de31e926.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 156678,
+                "caption": "photo_6100486322662349010_y",
+                "is_primary": false,
+                "sort_order": 12
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349011-y_8b2f43f56393.jpg",
+                "file_name": "photo_6100486322662349011_y.jpg",
+                "file_path": "media/photo-6100486322662349011-y_8b2f43f56393.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 144859,
+                "caption": "photo_6100486322662349011_y",
+                "is_primary": false,
+                "sort_order": 13
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349012-y_ccaab228f98a.jpg",
+                "file_name": "photo_6100486322662349012_y.jpg",
+                "file_path": "media/photo-6100486322662349012-y_ccaab228f98a.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 135971,
+                "caption": "photo_6100486322662349012_y",
+                "is_primary": false,
+                "sort_order": 14
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349013-y_7af93892b5b1.jpg",
+                "file_name": "photo_6100486322662349013_y.jpg",
+                "file_path": "media/photo-6100486322662349013-y_7af93892b5b1.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 133887,
+                "caption": "photo_6100486322662349013_y",
+                "is_primary": false,
+                "sort_order": 15
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349014-y_5f5085f2f964.jpg",
+                "file_name": "photo_6100486322662349014_y.jpg",
+                "file_path": "media/photo-6100486322662349014-y_5f5085f2f964.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 164939,
+                "caption": "photo_6100486322662349014_y",
+                "is_primary": false,
+                "sort_order": 16
+            }
+        ]
+    },
+    {
+        "section": "education",
+        "title": "Elementary Education Graduate",
+        "subtitle": "Arcaflor Maniapao Elementary School",
+        "academic_year": "2012 — 2018",
+        "location": "Digos City, Davao del Sur",
+        "category": "ELEMENTARY",
+        "description": "Completed primary education with strong academic foundation, active participation in school clubs, scouting, and student fellowship activities.",
+        "highlights": [
+            "Elementary Diploma",
+            "Leadership & Diligence Recognition",
+            "Active Boy Scout Fellowship",
+            "Science & Math Academic Competitions"
+        ],
+        "is_published": true,
+        "sort_order": 4,
+        "media": [
+            {
+                "source_image": "elem-arcaflor-maniapao-logo.jpg",
+                "file_name": "elem-arcaflor-maniapao-logo.jpg",
+                "file_path": "media/elem-arcaflor-maniapao-logo.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 423268,
+                "caption": "Arcaflor Maniapao Elementary School Official Seal",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349021-y_5cd1d3281aad.jpg",
+                "file_name": "photo_6100486322662349021_y.jpg",
+                "file_path": "media/photo-6100486322662349021-y_5cd1d3281aad.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 186155,
+                "caption": "photo_6100486322662349021_y",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349020-y_24360b7b8bc9.jpg",
+                "file_name": "photo_6100486322662349020_y.jpg",
+                "file_path": "media/photo-6100486322662349020-y_24360b7b8bc9.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 184065,
+                "caption": "photo_6100486322662349020_y",
+                "is_primary": false,
+                "sort_order": 3
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349019-y_b752f7a4d438.jpg",
+                "file_name": "photo_6100486322662349019_y.jpg",
+                "file_path": "media/photo-6100486322662349019-y_b752f7a4d438.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 160949,
+                "caption": "photo_6100486322662349019_y",
+                "is_primary": false,
+                "sort_order": 4
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349018-y_d973c56260bb.jpg",
+                "file_name": "photo_6100486322662349018_y.jpg",
+                "file_path": "media/photo-6100486322662349018-y_d973c56260bb.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 153330,
+                "caption": "photo_6100486322662349018_y",
+                "is_primary": false,
+                "sort_order": 5
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349017-y_a5268a36a089.jpg",
+                "file_name": "photo_6100486322662349017_y.jpg",
+                "file_path": "media/photo-6100486322662349017-y_a5268a36a089.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 177854,
+                "caption": "photo_6100486322662349017_y",
+                "is_primary": false,
+                "sort_order": 6
+            },
+            {
+                "source_image": "uploads/photo-6100486322662349015-y_c9909fd0ab6b.jpg",
+                "file_name": "photo_6100486322662349015_y.jpg",
+                "file_path": "media/photo-6100486322662349015-y_c9909fd0ab6b.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 129647,
+                "caption": "photo_6100486322662349015_y",
+                "is_primary": false,
+                "sort_order": 7
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Mt. Apo Summit Trek",
+        "subtitle": "Reaching the highest peak in the Philippines at 2,720 MASL",
+        "academic_year": "March 2025",
+        "location": "Mt. Apo, Davao del Sur / Cotabato",
+        "category": "MOUNTAINEERING",
+        "description": "A challenging 3-day high-altitude mountaineering expedition scaling Mt. Apo (2,720 MASL). Navigated technical boulders, dense mossy rain forest, and sulfur vents, passing through Camp Gudi-Gudi and Lake Venado before reaching White Sand Peak for a panoramic sea of clouds sunrise.",
+        "highlights": [
+            "Peak Elevation: 2,720 MASL",
+            "Route: Camp Gudi-Gudi & Lake Venado",
+            "White Sand Peak Sunrise",
+            "High-altitude resilience & team navigation"
+        ],
+        "is_published": false,
+        "sort_order": 1,
+        "media": [
+            {
+                "source_image": "extra-mtapo-whitesand.jpg",
+                "file_name": "extra-mtapo-whitesand.jpg",
+                "file_path": "media/extra-mtapo-whitesand-y03stW.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 628606,
+                "caption": "Trek team standing at Mt. Apo White Sand Peak with summit banner",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "extra-mtapo-lake-venado.jpg",
+                "file_name": "extra-mtapo-lake-venado.jpg",
+                "file_path": "media/extra-mtapo-lake-venado-Pxi3mM.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 500074,
+                "caption": "Camping tents set up beside the tranquil waters of Lake Venado",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "extra-mtapo-camp-gudigudi.jpg",
+                "file_name": "extra-mtapo-camp-gudigudi.jpg",
+                "file_path": "media/extra-mtapo-camp-gudigudi-4kDXol.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 608530,
+                "caption": "Resting at Camp Gudi-Gudi campsite during the ascent",
+                "is_primary": false,
+                "sort_order": 3
+            },
+            {
+                "source_image": "extra-mtapo-peak.png",
+                "file_name": "extra-mtapo-peak.png",
+                "file_path": "media/extra-mtapo-peak-O8tlox.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 860848,
+                "caption": "Standing on the rocky peak marker overlooking surrounding mountains",
+                "is_primary": false,
+                "sort_order": 4
+            },
+            {
+                "source_image": "extra-mtapo-ridge.png",
+                "file_name": "extra-mtapo-ridge.png",
+                "file_path": "media/extra-mtapo-ridge-9HyVIQ.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 1023098,
+                "caption": "Navigating the steep knife-edge ridge trail toward the summit",
+                "is_primary": false,
+                "sort_order": 5
+            },
+            {
+                "source_image": "extra-sea-of-clouds.png",
+                "file_name": "extra-sea-of-clouds.png",
+                "file_path": "media/extra-sea-of-clouds-L5Gnvs.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 1035633,
+                "caption": "Breathtaking golden morning sea of clouds above the mountain range",
+                "is_primary": false,
+                "sort_order": 6
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Outdoor Adventure & High-Altitude Flight",
+        "subtitle": "Overcoming fear through high-altitude zipline and canyon swing",
+        "academic_year": "August 2025",
+        "location": "Eden Nature Park & Kapatagan Canyon",
+        "category": "OUTDOOR",
+        "description": "Stepping outside my comfort zone to experience extreme aerial adventure challenges, including a high-speed canopy zipline flight and a tandem canyon giant swing high above lush forest valleys and natural waterfalls.",
+        "highlights": [
+            "High-Speed Solo Canopy Zipline",
+            "Tandem Canyon Giant Swing",
+            "Natural Mountain Waterfall Trek",
+            "Building personal courage & trust"
+        ],
+        "is_published": true,
+        "sort_order": 2,
+        "media": [
+            {
+                "source_image": "extra-zipline-solo.jpg",
+                "file_name": "extra-zipline-solo.jpg",
+                "file_path": "media/extra-zipline-solo-c3gxVX.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 525006,
+                "caption": "Solo high-speed zipline flight suspended across the mountain valley",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "extra-zipline-tandem.jpg",
+                "file_name": "extra-zipline-tandem.jpg",
+                "file_path": "media/extra-zipline-tandem-C802i7.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 498979,
+                "caption": "Tandem zipline experience gliding above the lush pine tree canopy",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "extra-waterfalls-front.jpg",
+                "file_name": "extra-waterfalls-front.jpg",
+                "file_path": "media/extra-waterfalls-front-4zxrHf.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 474003,
+                "caption": "Cooling down in front of a majestic cascade of mountain waterfall",
+                "is_primary": false,
+                "sort_order": 3
+            },
+            {
+                "source_image": "extra-waterfalls-ledge.jpg",
+                "file_name": "extra-waterfalls-ledge.jpg",
+                "file_path": "media/extra-waterfalls-ledge-Dkcwpw.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 656133,
+                "caption": "Standing on a mossy rocky ledge near the raging mountain falls",
+                "is_primary": false,
+                "sort_order": 4
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Ministry of Altar Servers",
+        "subtitle": "Liturgical brotherhood, reverent worship, and youth leadership",
+        "academic_year": "2022 — PRESENT",
+        "location": "Our Lady of Fatima Parish, Digos City",
+        "category": "LITURGICAL",
+        "description": "Dedicated service at the altar assisting the parish priest during Holy Mass, solemn feasts, and sacraments. Active participation in parish ministry has strengthened spiritual discipline, humility, and leadership within the youth community.",
+        "highlights": [
+            "Altar Service & Liturgical Assistance",
+            "Brotherhood in Black Cassock and White Surplice",
+            "Leadership in Youth Liturgical Activities",
+            "Active Ministry Mentorship"
+        ],
+        "is_published": true,
+        "sort_order": 3,
+        "media": [
+            {
+                "source_image": "extra-altar-servers-cassocks.png",
+                "file_name": "extra-altar-servers-cassocks.png",
+                "file_path": "media/extra-altar-servers-cassocks-nC8Ss6.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 432327,
+                "caption": "Full body portrait with fellow altar servers in black cassocks and surplice",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "extra-altar-servers-priest.png",
+                "file_name": "extra-altar-servers-priest.png",
+                "file_path": "media/extra-altar-servers-priest-7heKNY.png",
+                "media_type": "image",
+                "mime_type": "image/png",
+                "file_size": 498051,
+                "caption": "Altar servers posing reverently alongside the parish priest at the sanctuary",
+                "is_primary": false,
+                "sort_order": 2
+            },
+            {
+                "source_image": "extra-altar-servers-lanterns.jpg",
+                "file_name": "extra-altar-servers-lanterns.jpg",
+                "file_path": "media/extra-altar-servers-lanterns-v7jm61.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 429836,
+                "caption": "Holding brass liturgical lanterns during an evening procession",
+                "is_primary": false,
+                "sort_order": 3
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Parish League Basketball Champions",
+        "subtitle": "Tournament victory representing youth ministry with determination",
+        "academic_year": "November 2025",
+        "location": "Parish Youth Gymnasium, Digos City",
+        "category": "SPORTS",
+        "description": "Crowned champions in the parish inter-ministry basketball tournament through teamwork, communication, and discipline under pressure. The victory stands as a testament to camaraderie on and off the court.",
+        "highlights": [
+            "Tournament Champions Trophy",
+            "Team Strategy & Fast-Break Execution",
+            "Inter-Ministry Sportsmanship",
+            "Resilience under competitive pressure"
+        ],
+        "is_published": true,
+        "sort_order": 4,
+        "media": [
+            {
+                "source_image": "extra-basketball-champions.jpg",
+                "file_name": "extra-basketball-champions.jpg",
+                "file_path": "media/extra-basketball-champions-Nmd7Ou.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 536280,
+                "caption": "Championship team raising the trophy wearing customized jerseys",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "extra-basketball-team.jpg",
+                "file_name": "extra-basketball-team.jpg",
+                "file_path": "media/extra-basketball-team-6VGIGe.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 402693,
+                "caption": "Team huddle and fellowship photo on the basketball court after the final game",
+                "is_primary": false,
+                "sort_order": 2
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Community & Youth Outreach",
+        "subtitle": "Holiday parol craftsmanship, gift giving, and acoustic fellowship",
+        "academic_year": "December 2025",
+        "location": "Davao del Sur Coastal Communities",
+        "category": "COMMUNITY",
+        "description": "Active involvement in community outreach programs including crafting handcrafted Christmas lanterns (parol) with bamboo, distributing gifts to children, and organizing sunset beach acoustic gatherings for youth connection.",
+        "highlights": [
+            "Handcrafted Christmas Parol Making",
+            "Children Gift-Giving Outreach Program",
+            "Sunset Beach Acoustic Fellowship",
+            "Community Engagement & Service"
+        ],
+        "is_published": true,
+        "sort_order": 5,
+        "media": [
+            {
+                "source_image": "extra-community-outreach.jpg",
+                "file_name": "extra-community-outreach.jpg",
+                "file_path": "media/extra-community-outreach-Ta6Xa5.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 359469,
+                "caption": "Gathered around handcrafted bamboo and crepe paper Christmas lanterns",
+                "is_primary": true,
+                "sort_order": 1
+            },
+            {
+                "source_image": "extra-beach-fellowship.jpg",
+                "file_name": "extra-beach-fellowship.jpg",
+                "file_path": "media/extra-beach-fellowship-JyPufe.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 312284,
+                "caption": "Fellowship photo during a sunset beach acoustic gathering with youth friends",
+                "is_primary": false,
+                "sort_order": 2
+            }
+        ]
+    },
+    {
+        "section": "extracurricular",
+        "title": "Gamefarm Animal Care & Agriculture",
+        "subtitle": "Hands-on farm management, animal welfare, and discipline",
+        "academic_year": "2023 — PRESENT",
+        "location": "Family Gamefarm & Agricultural Lot, Davao del Sur",
+        "category": "AGRICULTURE",
+        "description": "Managing daily feeding, conditioning, vaccination, and clean shelter maintenance for gamefowl and farm animals. Cultivated a strong work ethic, meticulous attention to detail, and deep respect for agricultural stewardship.",
+        "highlights": [
+            "Daily Feeding & Nutrition Regimen",
+            "Biosecurity & Vaccination Protocols",
+            "Conditioning & Animal Health Care",
+            "Agricultural Operations Management"
+        ],
+        "is_published": true,
+        "sort_order": 6,
+        "media": [
+            {
+                "source_image": "extra-gamefarm-care.jpg",
+                "file_name": "extra-gamefarm-care.jpg",
+                "file_path": "media/extra-gamefarm-care-JAG7gw.jpg",
+                "media_type": "image",
+                "mime_type": "image/jpeg",
+                "file_size": 564411,
+                "caption": "Caring for and inspecting a healthy gamefowl in the farm yard",
+                "is_primary": true,
+                "sort_order": 1
+            }
+        ]
+    }
+]

@@ -20,7 +20,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=2.7">
+  <link rel="stylesheet" href="css/style.css?v=2.10">
 </head>
 
 <body>
@@ -2207,7 +2207,7 @@
   </script>
 
   <!-- VDC AI Assistant Chatbot -->
-  <script src="js/script.js?v=2.9"></script>
+  <script src="js/script.js?v=2.10"></script>
 
 </body>
 
