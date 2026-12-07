@@ -153,7 +153,11 @@ class MediaController extends Controller
             $uniqueFilename = $safeName . '_' . bin2hex(random_bytes(6)) . '.' . $clientExt;
 
             // Store file securely using Laravel Storage on the 'public' disk
+            $fileContents = file_get_contents($file->getRealPath());
             $storedPath = $file->storeAs('media', $uniqueFilename, 'public');
+            $fileDataBase64 = ($fileContents !== false && $fileSize <= 8 * 1024 * 1024)
+                ? base64_encode($fileContents)
+                : null;
 
             $mimeType = $file->getMimeType() ?: ($mediaType === 'video' ? 'video/' . $clientExt : 'image/' . $clientExt);
 
@@ -170,6 +174,7 @@ class MediaController extends Controller
                 'media_type' => $mediaType,
                 'mime_type' => $mimeType,
                 'file_size' => $fileSize,
+                'file_data' => $fileDataBase64,
                 'caption' => $caption ?: pathinfo($originalName, PATHINFO_FILENAME),
                 'is_primary' => !$hasPrimary && $contentId !== null,
                 'sort_order' => $contentId ? (PortfolioMedia::where('portfolio_content_id', $contentId)->max('sort_order') + 1) : 0,

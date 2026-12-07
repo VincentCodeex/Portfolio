@@ -34,8 +34,13 @@ ln -s /var/www/html/js public/js
 ln -s /var/www/html/image public/image
 php artisan storage:link || ln -s /var/www/html/storage/app/public public/storage
 
-# Automatically initialize SQLite file when DB_CONNECTION is sqlite (or no DB_URL is set)
-if [ "${DB_CONNECTION:-sqlite}" = "sqlite" ] || [ -z "${DB_URL}${DB_HOST}" ]; then
+# Automatically use external PostgreSQL when DB_URL/DB_HOST is configured; otherwise fall back to SQLite
+if [ -n "$DB_URL" ]; then
+  export DB_CONNECTION=pgsql
+  export DB_SSLMODE="${DB_SSLMODE:-require}"
+elif [ -n "$DB_HOST" ]; then
+  export DB_CONNECTION="${DB_CONNECTION:-pgsql}"
+else
   export DB_CONNECTION=sqlite
   export DB_DATABASE="${DB_DATABASE:-/var/www/html/database/database.sqlite}"
   touch "$DB_DATABASE"
@@ -71,19 +76,15 @@ require "vendor/autoload.php";
 $app = require "bootstrap/app.php";
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 
-$markerFile = storage_path("app/.synced_commit");
-$currentCommit = getenv("RENDER_GIT_COMMIT") ?: "local";
-$lastCommit = file_exists($markerFile) ? trim(file_get_contents($markerFile)) : "";
-
-if (App\Models\User::count() === 0 || App\Models\PortfolioContent::count() === 0 || ($currentCommit !== "local" && $currentCommit !== $lastCommit)) {
+// Only seed when database is empty so live CMS edits in external DB are never overwritten
+if (App\Models\User::count() === 0 || App\Models\PortfolioContent::count() === 0) {
     putenv("FORCE_SNAPSHOT_SEED=true");
     $_ENV["FORCE_SNAPSHOT_SEED"] = "true";
     Illuminate\Support\Facades\Artisan::call("db:seed", ["--class" => "DatabaseSeeder", "--force" => true]);
     echo Illuminate\Support\Facades\Artisan::output();
-    @file_put_contents($markerFile, $currentCommit);
 }
 
-// Restore seeded/snapshot media files into ephemeral storage/app/public if container restarted
+// Restore media files into ephemeral storage/app/public from DB file_data or image/ fallback
 Illuminate\Support\Facades\Storage::disk("public")->makeDirectory("media");
 $snapshotFile = database_path("seeders/portfolio_snapshot.json");
 $snapshotSources = [];
@@ -99,6 +100,13 @@ if (file_exists($snapshotFile)) {
 
 foreach (App\Models\PortfolioMedia::all() as $media) {
     if ($media->file_path && !str_starts_with($media->file_path, "http") && !Illuminate\Support\Facades\Storage::disk("public")->exists($media->file_path)) {
+        if (!empty($media->file_data)) {
+            $decoded = base64_decode($media->file_data, true);
+            if ($decoded !== false) {
+                Illuminate\Support\Facades\Storage::disk("public")->put($media->file_path, $decoded);
+                continue;
+            }
+        }
         $relSource = $snapshotSources[$media->file_path] ?? $media->file_name;
         $fallback = base_path("image/" . ltrim($relSource, "/"));
         if (!file_exists($fallback)) {

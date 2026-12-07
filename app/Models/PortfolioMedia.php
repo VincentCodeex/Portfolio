@@ -20,10 +20,13 @@ class PortfolioMedia extends Model
         'media_type',
         'mime_type',
         'file_size',
+        'file_data',
         'caption',
         'sort_order',
         'is_primary',
     ];
+
+    protected $hidden = ['file_data'];
 
     protected $casts = [
         'is_primary' => 'boolean',
@@ -44,8 +47,17 @@ class PortfolioMedia extends Model
             return $this->file_path;
         }
 
+        // Auto-restore persisted DB file_data onto disk if ephemeral storage reset
+        if ($this->file_path && !Storage::disk('public')->exists($this->file_path) && !empty($this->file_data)) {
+            $decoded = base64_decode($this->file_data, true);
+            if ($decoded !== false) {
+                Storage::disk('public')->makeDirectory(dirname($this->file_path));
+                Storage::disk('public')->put($this->file_path, $decoded);
+            }
+        }
+
         // Return universal root-relative web path starting with /storage/
-        // Works seamlessly across localhost:5500, localhost:8000, and my-portfolio.test
+        // Works seamlessly across localhost:5500, localhost:8000, my-portfolio.test, and Render
         return '/storage/' . ltrim($this->file_path, '/');
     }
 
